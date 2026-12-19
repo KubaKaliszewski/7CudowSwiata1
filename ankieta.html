@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Jakub Kaliszewski">
+<meta name="keywords" content="7 cudów świata, Koloseum, Machu Picchu, Tadź Mahal">
+<meta name="description" content="Strona o siedmiu cudach świata">
+<title>Ankieta</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="logo"><h1>7 cudów świata</h1></div>
+<div id="menu">
+  <input type="checkbox" id="p"><label for="p">☰ Menu</label>
+  <ul>
+    <li><a href="index.html">Strona główna</a></li>
+    <li><a href="opisy.html">Opisy</a></li>
+    <li><a href="ankieta.html">Ankieta</a></li>
+    <li><a href="index.html#film">Film i mapa</a></li>
+  </ul>
+</div>
+<div id="tresc">
+<h2>Ankieta</h2>
+<form>
+Imię: <input type="text" name="imie"><br><br>
+Wiek: <input type="number" name="wiek"><br><br>
+Czy chcesz odwiedzić któryś cud?<br>
+<input type="radio" name="t" value="tak"> Tak
+<input type="radio" name="t" value="nie"> Nie<br><br>
+Ulubiony cud:
+<select name="cud">
+<option>Wielki Mur Chiński</option>
+<option>Petra</option>
+<option>Chrystus Odkupiciel</option>
+<option>Machu Picchu</option>
+<option>Chichén Itzá</option>
+<option>Koloseum</option>
+<option>Tadź Mahal</option>
+</select><br><br>
+Interesuje mnie:<br>
+<input type="checkbox" name="h"> historia
+<input type="checkbox" name="a"> architektura
+<input type="checkbox" name="p"> przyroda<br><br>
+<input type="submit" value="Wyślij">
+<input type="reset" value="Wyczyść">
+</form>
+</div>
+<div id="boczny">
+<h3>Ciekawostka</h3>
+<p>Nowe siedem cudów świata wybrano w 2007 roku.</p>
+</div>
+<div id="stopka">Jakub Kaliszewski, 2Ta</div>
+</body>
+</html>
